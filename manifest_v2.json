@@ -1,0 +1,47 @@
+{
+  "item": {
+    "id": "979862787280",
+    "restype": "watchface",
+    "name": "小黑醒醒",
+    "description": "小黑是一只住在手环里的小家伙。时间、天气、节日和你的手势，都会让它做出不同的反应。\n\n【初次唤醒】第一次亮屏，按画面提示轻点小黑，等它睁眼、伸出小手。看到礼物提示时，点礼物继续。\n【读时和回场】点时间，小黑会用道具接水、擦去旧数字，再写出当前时间。每次亮屏有机会看到它从底部、侧边、降落伞、绳索、滑梯、传送门或纸飞机回到画面。支持息屏读时和奶油白、冰蓝、薄荷绿、蜜桃粉四套配色。\n【捏、拎、抛】轻点小黑有挤压反馈。连点三下出现爱心后，按住并移动即可拎起；松手会弹回，快速拖动松手可抛起。空闲或睡觉时晃动手环，还有晕眼反应。\n【道具和收藏】看到可互动道具，可以按画面尝试轻点、拖动或松手。例子包括戳气球、接纸飞机、拖羽毛挠痒、揭贴纸、磁铁吸手、玩具火车、悠悠球、果冻、卷尺和大弹球。日常与周末会遇到礼盒，可陆续解锁供水道具和 30 件口袋玩具，礼物进度保存在表盘内。\n【生活与节日】小黑会散步、挥手、发呆、困倦、睡觉，早晨还有刷牙动画；第二晚以后可能收到眼罩礼物。解锁无人机后，夜间空闲时轻点顶部可触发灯光和双人舞。手环天气数据为下雪时，可点雪花堆雪人。对应节日会出现道具、帽子或节日徽章，点徽章可重播适用场景；跨年有倒数和烟花。\n【电量与退出】电量 20% 及以下会出现黄色提醒，10% 及以下为红色。解锁无人机后，充电时还能看到无人机效果。拖拎或道具互动中先松手，等动画和爱心结束，回到普通表盘后再用系统手势或长按切换。\n【安装与售后】在 AstroBox 绑定下单使用的爱发电账号，选择与你手环完全一致的型号。若提示购买、需要激活码或安装失败，请私信我准确型号（如小米手环 10 NFC）和页面截图，我会核对并协助。体验问题和建议也欢迎联系 Kidming。\n\nWake Up, Xiaohei! is an interactive watch face. Tap to wake Xiaohei and let him wash and rewrite the time. Tap him three times, then hold and drag to pick him up; release to watch him bounce back. Discover toys, gifts, wake-up entrances, daily routines, seasonal outfits, fireworks, snow play and a nighttime dance. The face also includes four color themes, always-on time, low-battery cues and charging effects. If you run into an activation issue, contact Kidming with your exact band model and a screenshot.",
+    "preview": [
+      "media/penguin-detail-01.webp",
+      "media/penguin-detail-02.webp",
+      "media/penguin-detail-03.webp"
+    ],
+    "icon": "media/penguin-icon-final.webp",
+    "cover": "media/penguin-cover-final.jpg",
+    "author": [
+      {
+        "name": "914173667",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/penguin.bin",
+      "versionCode": 65536
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/penguin.bin",
+      "versionCode": 65536
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/penguin.bin",
+      "versionCode": 65536
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/penguin.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
